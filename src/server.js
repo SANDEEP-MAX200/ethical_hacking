@@ -1,6 +1,7 @@
 import express from "express";
 import cors from "cors";
 import scanRoutes from "./backend/routes/ScanRoutes.js";
+import bulkScanRoutes from "./backend/routes/BulkScanRoutes.js";
 
 const app = express();
 
@@ -21,6 +22,7 @@ app.get("/", (req, res) => {
 
 // Routes
 app.use("/", scanRoutes);
+app.use("/", bulkScanRoutes);
 
 // Port
 const PORT = 5000;
